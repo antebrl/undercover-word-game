@@ -74,7 +74,7 @@ export default {
       eliminatedYou: "Vous avez été éliminé",
       eliminatedPlayer: "{{name}} a été éliminé !",
       youWereA: "Tu étais un·e",
-      theyWereA: "Iel était un·e",
+      theyWereA: "Il ou elle était un·e",
       theirWordWas: "Leur mot était :",
       finalGuess: "Faites votre dernière supposition !",
       enterGuess: "Entrez votre supposition...",
